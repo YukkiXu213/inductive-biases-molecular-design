@@ -1,0 +1,58 @@
+# Data files (too large for git)
+data/processed_geom_100k/
+*.npz
+*.pkl
+*.tar.gz
+
+# But keep structure
+!data/sample/
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+env/
+venv/
+ENV/
+.venv
+environment.yml
+
+# Jupyter
+.ipynb_checkpoints/
+*.ipynb_checkpoints
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Model checkpoints
+checkpoints/
+*.pt
+*.pth
+models/weights/
+
+# Results (keep structure, ignore contents)
+results/**/*.json
+results/**/*.csv
+!results/.gitkeep
+
+# Logs
+*.log
+logs/
+wandb/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Temporary
+tmp/
+temp/
+*.tmp
+
+# History
+.history
