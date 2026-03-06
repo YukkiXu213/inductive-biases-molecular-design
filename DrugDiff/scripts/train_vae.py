@@ -21,7 +21,7 @@ Path(CKPT_DIR).mkdir(parents=True, exist_ok=True)
 
 # ── hyperparameters ────────────────────────────────────────────────────────────
 BATCH_SIZE  = 256
-MAX_EPOCHS  = 50
+MAX_EPOCHS  = 100
 LATENT_DIM  = 1024
 EMBED_DIM   = 64
 

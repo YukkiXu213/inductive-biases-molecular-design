@@ -23,7 +23,7 @@ VAE_CKPT = "/checkpoints/vae/vae_geom.pt"  # relative to REPO_PATH (as ddpm.py e
 
 # ── hyperparameters ────────────────────────────────────────────────────────────
 BATCH_SIZE = 256
-MAX_EPOCHS = 100
+MAX_EPOCHS = 256
 INPUT_DIM  = 1024
 MLP_DIMS   = 2048
 

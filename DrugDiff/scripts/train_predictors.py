@@ -19,7 +19,7 @@ OUT_DIR     = REPO_PATH + "/model"
 
 # ── hyperparameters ────────────────────────────────────────────────────────────
 BATCH_SIZE = 256
-MAX_EPOCHS = 30
+MAX_EPOCHS = 50
 LATENT_DIM = 1024
 EMBED_DIM  = 64
 
